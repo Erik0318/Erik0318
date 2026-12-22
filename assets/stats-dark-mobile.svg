@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="1220" viewBox="0 0 420 1220" role="img" aria-labelledby="title desc">
-<title id="title">Erik0318 · GitHub statistics</title><desc id="desc">272 contributions, 162 commits, 22 pull requests, 0 reviews in the past year. 3 stars and 9 public original repositories. Longest streak 10 days. Weekly contribution history, language distribution, weekday activity, and repository code composition.</desc>
+<title id="title">Erik0318 · GitHub statistics</title><desc id="desc">273 contributions, 163 commits, 22 pull requests, 0 reviews in the past year. 3 stars and 9 public original repositories. Longest streak 10 days. Weekly contribution history, language distribution, weekday activity, and repository code composition.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}.draw{animation:draw 1.8s ease-out both}.bar,.ring{animation:fade 1.2s ease-out both}@keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}@keyframes fade{from{opacity:.65}to{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect x=".5" y=".5" width="419" height="1219" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="24" y="32" font-size="16" fill="#e6edf3" font-weight="600">GitHub activity</text>
-<text x="24" y="54" font-size="11" fill="#919aa5" >Dec 21, 2026 · PT</text>
+<text x="24" y="54" font-size="11" fill="#919aa5" >Dec 22, 2026 · PT</text>
 <text x="24" y="78" font-size="11" fill="#919aa5" >Activity: 12 mo</text>
-<text x="24" y="118" font-size="31" fill="#e6edf3" font-weight="600">272</text>
+<text x="24" y="118" font-size="31" fill="#e6edf3" font-weight="600">273</text>
 <text x="24" y="142" font-size="11" fill="#919aa5" >Contributions</text>
-<text x="150" y="118" font-size="31" fill="#e6edf3" font-weight="600">162</text>
+<text x="150" y="118" font-size="31" fill="#e6edf3" font-weight="600">163</text>
 <text x="150" y="142" font-size="11" fill="#919aa5" >Commits</text>
 <text x="276" y="118" font-size="31" fill="#e6edf3" font-weight="600">22</text>
 <text x="276" y="142" font-size="11" fill="#919aa5" >Pull requests</text>
@@ -18,13 +18,13 @@
 <text x="276" y="196" font-size="31" fill="#e6edf3" font-weight="600">9</text>
 <text x="276" y="220" font-size="11" fill="#919aa5" >Public repos</text>
 <path d="M24 240H396" stroke="#30363d"/>
-<text x="24" y="278" font-size="22" fill="#e6edf3" font-weight="600">0d</text>
+<text x="24" y="278" font-size="22" fill="#e6edf3" font-weight="600">1d</text>
 <text x="24" y="298" font-size="10" fill="#919aa5" >Current streak</text>
 <text x="120" y="278" font-size="22" fill="#e6edf3" font-weight="600">10d</text>
 <text x="120" y="298" font-size="10" fill="#919aa5" >Best streak</text>
 <text x="216" y="278" font-size="22" fill="#e6edf3" font-weight="600">29</text>
 <text x="216" y="298" font-size="10" fill="#919aa5" >Best day</text>
-<text x="312" y="278" font-size="22" fill="#e6edf3" font-weight="600">19%</text>
+<text x="312" y="278" font-size="22" fill="#e6edf3" font-weight="600">20%</text>
 <text x="312" y="298" font-size="10" fill="#919aa5" >Days active</text>
 <path d="M24 319H396" stroke="#30363d"/>
 <text x="24" y="351" font-size="15" fill="#e6edf3" font-weight="600">Contribution history</text>
@@ -35,8 +35,8 @@
 <text x="40" y="464" font-size="10" fill="#919aa5" text-anchor="end">20</text>
 <path d="M50 406H396" stroke="#30363d" stroke-dasharray="2 5"/>
 <text x="40" y="410" font-size="10" fill="#919aa5" text-anchor="end">40</text>
-<path d="M50.00 514.00 L56.65 514.00 L63.31 514.00 L69.96 514.00 L76.62 514.00 L83.27 514.00 L89.92 514.00 L96.58 514.00 L103.23 497.80 L109.88 406.00 L116.54 454.60 L123.19 468.10 L129.85 476.20 L136.50 449.20 L143.15 484.30 L149.81 492.40 L156.46 505.90 L163.12 505.90 L169.77 481.60 L176.42 511.30 L183.08 508.60 L189.73 508.60 L196.38 511.30 L203.04 514.00 L209.69 503.20 L216.35 489.70 L223.00 435.70 L229.65 511.30 L236.31 449.20 L242.96 511.30 L249.62 514.00 L256.27 508.60 L262.92 514.00 L269.58 514.00 L276.23 514.00 L282.88 514.00 L289.54 514.00 L296.19 514.00 L302.85 514.00 L309.50 492.40 L316.15 503.20 L322.81 514.00 L329.46 514.00 L336.12 514.00 L342.77 465.40 L349.42 500.50 L356.08 511.30 L362.73 514.00 L369.38 514.00 L376.04 514.00 L382.69 514.00 L389.35 514.00 L396.00 514.00 L396 514 L50 514Z" fill="#15271f"/>
-<path class="draw" d="M50.00 514.00 L56.65 514.00 L63.31 514.00 L69.96 514.00 L76.62 514.00 L83.27 514.00 L89.92 514.00 L96.58 514.00 L103.23 497.80 L109.88 406.00 L116.54 454.60 L123.19 468.10 L129.85 476.20 L136.50 449.20 L143.15 484.30 L149.81 492.40 L156.46 505.90 L163.12 505.90 L169.77 481.60 L176.42 511.30 L183.08 508.60 L189.73 508.60 L196.38 511.30 L203.04 514.00 L209.69 503.20 L216.35 489.70 L223.00 435.70 L229.65 511.30 L236.31 449.20 L242.96 511.30 L249.62 514.00 L256.27 508.60 L262.92 514.00 L269.58 514.00 L276.23 514.00 L282.88 514.00 L289.54 514.00 L296.19 514.00 L302.85 514.00 L309.50 492.40 L316.15 503.20 L322.81 514.00 L329.46 514.00 L336.12 514.00 L342.77 465.40 L349.42 500.50 L356.08 511.30 L362.73 514.00 L369.38 514.00 L376.04 514.00 L382.69 514.00 L389.35 514.00 L396.00 514.00" fill="none" stroke="#9bc5b5" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
+<path d="M50.00 514.00 L56.65 514.00 L63.31 514.00 L69.96 514.00 L76.62 514.00 L83.27 514.00 L89.92 514.00 L96.58 514.00 L103.23 497.80 L109.88 406.00 L116.54 454.60 L123.19 468.10 L129.85 476.20 L136.50 449.20 L143.15 484.30 L149.81 492.40 L156.46 505.90 L163.12 505.90 L169.77 481.60 L176.42 511.30 L183.08 508.60 L189.73 508.60 L196.38 511.30 L203.04 514.00 L209.69 503.20 L216.35 489.70 L223.00 435.70 L229.65 511.30 L236.31 449.20 L242.96 511.30 L249.62 514.00 L256.27 508.60 L262.92 514.00 L269.58 514.00 L276.23 514.00 L282.88 514.00 L289.54 514.00 L296.19 514.00 L302.85 514.00 L309.50 492.40 L316.15 503.20 L322.81 514.00 L329.46 514.00 L336.12 514.00 L342.77 465.40 L349.42 500.50 L356.08 511.30 L362.73 514.00 L369.38 514.00 L376.04 514.00 L382.69 514.00 L389.35 514.00 L396.00 511.30 L396 514 L50 514Z" fill="#15271f"/>
+<path class="draw" d="M50.00 514.00 L56.65 514.00 L63.31 514.00 L69.96 514.00 L76.62 514.00 L83.27 514.00 L89.92 514.00 L96.58 514.00 L103.23 497.80 L109.88 406.00 L116.54 454.60 L123.19 468.10 L129.85 476.20 L136.50 449.20 L143.15 484.30 L149.81 492.40 L156.46 505.90 L163.12 505.90 L169.77 481.60 L176.42 511.30 L183.08 508.60 L189.73 508.60 L196.38 511.30 L203.04 514.00 L209.69 503.20 L216.35 489.70 L223.00 435.70 L229.65 511.30 L236.31 449.20 L242.96 511.30 L249.62 514.00 L256.27 508.60 L262.92 514.00 L269.58 514.00 L276.23 514.00 L282.88 514.00 L289.54 514.00 L296.19 514.00 L302.85 514.00 L309.50 492.40 L316.15 503.20 L322.81 514.00 L329.46 514.00 L336.12 514.00 L342.77 465.40 L349.42 500.50 L356.08 511.30 L362.73 514.00 L369.38 514.00 L376.04 514.00 L382.69 514.00 L389.35 514.00 L396.00 511.30" fill="none" stroke="#9bc5b5" stroke-width="2" stroke-linejoin="round" pathLength="1"/>
 <circle cx="109.88461538461539" cy="406" r="3.5" fill="#9bc5b5" stroke="#0d1117" stroke-width="2"><title>Week of 2026-02-23: 40 contributions</title></circle>
 <text x="109.88461538461539" y="395" font-size="11" fill="#9bc5b5" text-anchor="middle">40</text>
 <text x="50" y="536" font-size="10" fill="#919aa5" text-anchor="start">Dec</text>
@@ -47,37 +47,37 @@
 <text x="24" y="577" font-size="15" fill="#e6edf3" font-weight="600">Language mix</text>
 <text x="24" y="598" font-size="11" fill="#919aa5" >Code bytes</text>
 <circle cx="96" cy="689" r="61" fill="none" stroke="#20262e" stroke-width="18"/>
-<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#aecfbe" stroke-width="18" stroke-dasharray="132.954 383.274" stroke-dashoffset="0" transform="rotate(-90 96 689)"><title>TypeScript: 35.5%</title></circle>
-<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#8eaf9f" stroke-width="18" stroke-dasharray="99.202 383.274" stroke-dashoffset="-135.95401260111734" transform="rotate(-90 96 689)"><title>JavaScript: 26.7%</title></circle>
-<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#709381" stroke-width="18" stroke-dasharray="53.405 383.274" stroke-dashoffset="-238.15613394455806" transform="rotate(-90 96 689)"><title>HTML: 14.7%</title></circle>
-<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#567362" stroke-width="18" stroke-dasharray="44.128 383.274" stroke-dashoffset="-294.5609261571116" transform="rotate(-90 96 689)"><title>Rust: 12.3%</title></circle>
-<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#3e5548" stroke-width="18" stroke-dasharray="24.253 383.274" stroke-dashoffset="-341.68925271615797" transform="rotate(-90 96 689)"><title>CSS: 7.1%</title></circle>
-<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#2c3c34" stroke-width="18" stroke-dasharray="12.182 383.274" stroke-dashoffset="-368.9425357031025" transform="rotate(-90 96 689)"><title>Other: 3.7%</title></circle>
+<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#aecfbe" stroke-width="18" stroke-dasharray="129.872 383.274" stroke-dashoffset="0" transform="rotate(-90 96 689)"><title>TypeScript: 34.7%</title></circle>
+<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#8eaf9f" stroke-width="18" stroke-dasharray="104.469 383.274" stroke-dashoffset="-132.87249624865177" transform="rotate(-90 96 689)"><title>JavaScript: 28.0%</title></circle>
+<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#709381" stroke-width="18" stroke-dasharray="53.230 383.274" stroke-dashoffset="-240.34148268203327" transform="rotate(-90 96 689)"><title>HTML: 14.7%</title></circle>
+<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#567362" stroke-width="18" stroke-dasharray="43.060 383.274" stroke-dashoffset="-296.5716922865372" transform="rotate(-90 96 689)"><title>Rust: 12.0%</title></circle>
+<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#3e5548" stroke-width="18" stroke-dasharray="23.636 383.274" stroke-dashoffset="-342.63181419183695" transform="rotate(-90 96 689)"><title>CSS: 6.9%</title></circle>
+<circle class="ring" cx="96" cy="689" r="61" fill="none" stroke="#2c3c34" stroke-width="18" stroke-dasharray="11.906 383.274" stroke-dashoffset="-369.26737773397895" transform="rotate(-90 96 689)"><title>Other: 3.7%</title></circle>
 <text x="96" y="689" font-size="25" fill="#e6edf3" text-anchor="middle" font-weight="600">35%</text>
 <text x="96" y="711" font-size="11" fill="#919aa5" text-anchor="middle">TypeScript</text>
 <rect x="190" y="626" width="7" height="7" rx="2" fill="#aecfbe" />
 <text x="205" y="634" font-size="11" fill="#e6edf3" >TypeScript</text>
-<text x="396" y="634" font-size="11" fill="#919aa5" text-anchor="end">35.5%</text>
+<text x="396" y="634" font-size="11" fill="#919aa5" text-anchor="end">34.7%</text>
 <rect x="190" y="650" width="7" height="7" rx="2" fill="#8eaf9f" />
 <text x="205" y="658" font-size="11" fill="#e6edf3" >JavaScript</text>
-<text x="396" y="658" font-size="11" fill="#919aa5" text-anchor="end">26.7%</text>
+<text x="396" y="658" font-size="11" fill="#919aa5" text-anchor="end">28.0%</text>
 <rect x="190" y="674" width="7" height="7" rx="2" fill="#709381" />
 <text x="205" y="682" font-size="11" fill="#e6edf3" >HTML</text>
 <text x="396" y="682" font-size="11" fill="#919aa5" text-anchor="end">14.7%</text>
 <rect x="190" y="698" width="7" height="7" rx="2" fill="#567362" />
 <text x="205" y="706" font-size="11" fill="#e6edf3" >Rust</text>
-<text x="396" y="706" font-size="11" fill="#919aa5" text-anchor="end">12.3%</text>
+<text x="396" y="706" font-size="11" fill="#919aa5" text-anchor="end">12.0%</text>
 <rect x="190" y="722" width="7" height="7" rx="2" fill="#3e5548" />
 <text x="205" y="730" font-size="11" fill="#e6edf3" >CSS</text>
-<text x="396" y="730" font-size="11" fill="#919aa5" text-anchor="end">7.1%</text>
+<text x="396" y="730" font-size="11" fill="#919aa5" text-anchor="end">6.9%</text>
 <rect x="190" y="746" width="7" height="7" rx="2" fill="#2c3c34" />
 <text x="205" y="754" font-size="11" fill="#e6edf3" >Other</text>
 <text x="396" y="754" font-size="11" fill="#919aa5" text-anchor="end">3.7%</text>
 <path d="M24 789H396" stroke="#30363d"/>
 <text x="24" y="821" font-size="15" fill="#e6edf3" font-weight="600">Weekly rhythm</text>
 <text x="24" y="842" font-size="11" fill="#919aa5" >GitHub calendar</text>
-<rect x="33" y="929" width="33.142857142857146" height="17" rx="2" fill="#9bc5b5" class="bar"/>
-<text x="50.57142857142857" y="921" font-size="10" fill="#919aa5" text-anchor="middle">17</text>
+<rect x="33" y="928" width="33.142857142857146" height="18" rx="2" fill="#9bc5b5" class="bar"/>
+<text x="50.57142857142857" y="920" font-size="10" fill="#919aa5" text-anchor="middle">18</text>
 <text x="50.57142857142857" y="966" font-size="11" fill="#919aa5" text-anchor="middle">M</text>
 <rect x="86.14285714285714" y="924" width="33.142857142857146" height="22" rx="2" fill="#9bc5b5" class="bar"/>
 <text x="103.71428571428571" y="916" font-size="10" fill="#919aa5" text-anchor="middle">22</text>
@@ -107,10 +107,10 @@
 <rect x="336.87" y="1076" width="0.13" height="8" fill="#709381"><title>Letterboxd-AI-Review · HTML: 0.1%</title></rect>
 <text x="396" y="1085" font-size="10" fill="#919aa5" text-anchor="end">464k</text>
 <text x="24" y="1109" font-size="11" fill="#e6edf3" >HomePage</text>
-<rect x="159.00" y="1100" width="119.38" height="8" fill="#709381"><title>HomePage · HTML: 67.1%</title></rect>
-<rect x="278.38" y="1100" width="45.39" height="8" fill="#8eaf9f"><title>HomePage · JavaScript: 25.5%</title></rect>
-<rect x="323.77" y="1100" width="13.23" height="8" fill="#3e5548"><title>HomePage · CSS: 7.4%</title></rect>
-<text x="396" y="1109" font-size="10" fill="#919aa5" text-anchor="end">221k</text>
+<rect x="159.00" y="1100" width="109.56" height="8" fill="#709381"><title>HomePage · HTML: 61.6%</title></rect>
+<rect x="268.56" y="1100" width="56.55" height="8" fill="#8eaf9f"><title>HomePage · JavaScript: 31.8%</title></rect>
+<rect x="325.11" y="1100" width="11.89" height="8" fill="#3e5548"><title>HomePage · CSS: 6.7%</title></rect>
+<text x="396" y="1109" font-size="10" fill="#919aa5" text-anchor="end">246k</text>
 <text x="24" y="1133" font-size="11" fill="#e6edf3" >Twigoo</text>
 <rect x="159.00" y="1124" width="159.82" height="8" fill="#8eaf9f"><title>Twigoo · JavaScript: 89.8%</title></rect>
 <rect x="318.82" y="1124" width="17.38" height="8" fill="#3e5548"><title>Twigoo · CSS: 9.8%</title></rect>

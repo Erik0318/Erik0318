@@ -11,13 +11,13 @@
 
 | Past year | |
 | :--- | ---: |
-| Contributions | 272 |
-| Commit contributions | 162 |
+| Contributions | 273 |
+| Commit contributions | 163 |
 | Pull requests opened | 22 |
 | Pull request reviews | 0 |
 | Issues opened | 1 |
-| Active days | 71 / 365 |
-| Current / longest streak | 0 / 10 days |
+| Active days | 72 / 365 |
+| Current / longest streak | 1 / 10 days |
 | Most contributions in a day | 29 |
 | Most active week | 40 contributions · week of 2026-02-23 |
 
@@ -25,7 +25,7 @@
 
 | Repository | Last push (Pacific) | Stars | Forks |
 | :--- | :--- | ---: | ---: |
-| [HomePage](https://github.com/Erik0318/HomePage) | 2026-11-11 | 0 | 0 |
+| [HomePage](https://github.com/Erik0318/HomePage) | 2026-12-21 | 0 | 0 |
 | [Suture](https://github.com/Erik0318/Suture) | 2026-07-11 | 0 | 0 |
 | [tang25k-cpu](https://github.com/Erik0318/tang25k-cpu) | 2026-06-24 | 0 | 0 |
 | [Twigoo](https://github.com/Erik0318/Twigoo) | 2026-06-15 | 3 | 0 |
@@ -36,18 +36,18 @@
 
 **Languages by code size**
 
-TypeScript 35.5% · JavaScript 26.7% · HTML 14.7% · Rust 12.3% · CSS 7.1% · Other 3.7%
+TypeScript 34.7% · JavaScript 28.0% · HTML 14.7% · Rust 12.0% · CSS 6.9% · Other 3.7%
 
 **Repository language composition**
 
 | Repository | Code size | Languages |
 | :--- | ---: | :--- |
 | Letterboxd analytics | 464,170 bytes | TypeScript 82.4% · JavaScript 9.1% · CSS 8.5% · HTML 0.1% |
-| HomePage | 221,486 bytes | HTML 67.1% · JavaScript 25.5% · CSS 7.4% |
+| HomePage | 246,496 bytes | HTML 61.6% · JavaScript 31.8% · CSS 6.7% |
 | Twigoo | 164,744 bytes | JavaScript 89.8% · CSS 9.8% · HTML 0.4% |
 | Suture | 139,655 bytes | Rust 95.0% · Shell 2.5% · PowerShell 1.7% · Inno Setup 0.9% |
 | TempoPilot | 39,373 bytes | JavaScript 78.3% · CSS 12.4% · HTML 9.2% |
 
-<sub>Collected 2026-12-21 16:45 PST. Activity covers GitHub calendar dates 2025-12-23 through 2026-12-22. Stars and repository counts cover public, owned, non-fork repositories. Language percentages use code bytes and exclude archived repositories and this profile. Streaks use calendar days, with today allowed to finish. These numbers describe activity, not proficiency.</sub>
+<sub>Collected 2026-12-22 06:15 PST. Activity covers GitHub calendar dates 2025-12-23 through 2026-12-22. Stars and repository counts cover public, owned, non-fork repositories. Language percentages use code bytes and exclude archived repositories and this profile. Streaks use calendar days, with today allowed to finish. These numbers describe activity, not proficiency.</sub>
 
 [Methodology and refresh settings](./stats.md)
